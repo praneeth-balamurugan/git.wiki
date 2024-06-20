@@ -78,12 +78,6 @@ git push origin branch-1
 ![Screenshot 2024-06-20 214315](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/d3f5147d-22b1-4088-8254-97be6ffcf2af)
 
 ![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/a9d708ab-2f9b-4335-bb1c-d5399d082c10)
-![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/6ed80e64-d127-4446-a773-de04acfbe5cc)
-![Screenshot 2024-06-20 214416](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/10c17bb4-8e18-48ee-a315-a38671a49ce4)
-![Screenshot 2024-06-20 214437](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/ed6c3c74-4dfa-4281-b44c-f92ebbf6da75)
-![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/e0e00823-12d3-4296-972b-efbebbef7088)
-
-
 
 ### 5. Pulling Changes to the Main Branch
 Switch back to the main branch:
@@ -105,3 +99,8 @@ git push origin main
 Practiced the basic Git operations including repository initialization, committing changes, creating branches, pushing to a remote repository, and merging branches. This is a fundamental workflow that you will use frequently in real-world projects.
 
 ---
+
+
+![Screenshot 2024-06-20 214416](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/10c17bb4-8e18-48ee-a315-a38671a49ce4)
+![Screenshot 2024-06-20 214437](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/ed6c3c74-4dfa-4281-b44c-f92ebbf6da75)
+![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/e0e00823-12d3-4296-972b-efbebbef7088)
