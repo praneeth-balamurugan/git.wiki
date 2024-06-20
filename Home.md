@@ -77,7 +77,7 @@ git push origin branch-1
 
 ![Screenshot 2024-06-20 214315](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/d3f5147d-22b1-4088-8254-97be6ffcf2af)
 
-## UI
+## UI overview
 ![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/a9d708ab-2f9b-4335-bb1c-d5399d082c10)
 
 ### 5. Pulling Changes to the Main Branch
@@ -103,5 +103,9 @@ Practiced the basic Git operations including repository initialization, committi
 
 
 ![Screenshot 2024-06-20 214416](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/10c17bb4-8e18-48ee-a315-a38671a49ce4)
+
+## Pull request
 ![Screenshot 2024-06-20 214437](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/ed6c3c74-4dfa-4281-b44c-f92ebbf6da75)
+
+## Merging the Branch
 ![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/e0e00823-12d3-4296-972b-efbebbef7088)
