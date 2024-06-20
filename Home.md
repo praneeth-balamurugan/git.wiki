@@ -77,6 +77,7 @@ git push origin branch-1
 
 ![Screenshot 2024-06-20 214315](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/d3f5147d-22b1-4088-8254-97be6ffcf2af)
 
+## UI
 ![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/a9d708ab-2f9b-4335-bb1c-d5399d082c10)
 
 ### 5. Pulling Changes to the Main Branch
