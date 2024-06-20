@@ -87,29 +87,8 @@ git push origin branch-1
 ![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/92edaa54-ed85-4982-b54d-c730a71c199f)
 
 
-### 5. Creating Another Branch and Adding Another File
-Create and switch to a new branch `branch-2`:
-```bash
-git checkout -b branch-2
-```
 
-Create a new file and add some content to it:
-```bash
-echo "Another file content" >> anotherfile.txt
-```
-
-Add and commit the new file:
-```bash
-git add anotherfile.txt
-git commit -m "added anotherfile.txt in branch-2"
-```
-
-Push the branch to the remote repository:
-```bash
-git push origin branch-2
-```
-
-### 6. Pulling Changes to the Main Branch
+### 5. Pulling Changes to the Main Branch
 Switch back to the main branch:
 ```bash
 git checkout main
