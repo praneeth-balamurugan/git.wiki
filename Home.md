@@ -1,40 +1,4 @@
-
-Add and commit the changes:
-```bash
-git add readme.md
-git commit -m "commit from branch 1"
-```
-
-Push the branch to the remote repository:
-```bash
-git push origin branch-1
-```
-
-
-Add and commit the changes:
-```bash
-git add readme.md
-git commit -m "commit from branch 1"
-```
-
-Push the branch to the remote repository:
-```bash
-git push origin branch-1
-```
-
-
-Add and commit the changes:
-```bash
-git add readme.md
-git commit -m "commit from branch 1"
-```
-
-Push the branch to the remote repository:
-```bash
-git push origin branch-1
-```
-
-###Git Practise
+##Git Practise
 ## Introduction
 This guide will walk you through the basic Git operations, including creating a repository, initializing it, pushing code, creating branches, and merging branches back into the main branch.
 
