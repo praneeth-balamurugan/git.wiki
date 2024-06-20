@@ -1,4 +1,40 @@
 
+Add and commit the changes:
+```bash
+git add readme.md
+git commit -m "commit from branch 1"
+```
+
+Push the branch to the remote repository:
+```bash
+git push origin branch-1
+```
+
+
+Add and commit the changes:
+```bash
+git add readme.md
+git commit -m "commit from branch 1"
+```
+
+Push the branch to the remote repository:
+```bash
+git push origin branch-1
+```
+
+
+Add and commit the changes:
+```bash
+git add readme.md
+git commit -m "commit from branch 1"
+```
+
+Push the branch to the remote repository:
+```bash
+git push origin branch-1
+```
+
+###Git Practise
 ## Introduction
 This guide will walk you through the basic Git operations, including creating a repository, initializing it, pushing code, creating branches, and merging branches back into the main branch.
 
@@ -61,17 +97,6 @@ echo "Praneeth It" >> readme.md
 ```
 
 ![Screenshot 2024-06-20 214242](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/b44af3f3-0771-4e5c-8a5c-649487aa6cf6)
-![Screenshot 2024-06-20 214315](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/e989eb40-dc03-4847-9ed9-fdb90fc54ea8)
-![Screenshot 2024-06-20 214315](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/d3f5147d-22b1-4088-8254-97be6ffcf2af)
-![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/a9d708ab-2f9b-4335-bb1c-d5399d082c10)
-![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/6ed80e64-d127-4446-a773-de04acfbe5cc)
-![Screenshot 2024-06-20 214416](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/10c17bb4-8e18-48ee-a315-a38671a49ce4)
-![Screenshot 2024-06-20 214416](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/1f250b73-fc56-41f5-b381-3bca0876f8ad)
-![Screenshot 2024-06-20 214437](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/ed6c3c74-4dfa-4281-b44c-f92ebbf6da75)
-![Screenshot 2024-06-20 214437](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/cf298366-8981-45ce-b03a-ea31c447502c)
-![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/e0e00823-12d3-4296-972b-efbebbef7088)
-![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/92edaa54-ed85-4982-b54d-c730a71c199f)
-# Git Practice Guide
 
 
 Add and commit the changes:
@@ -84,6 +109,18 @@ Push the branch to the remote repository:
 ```bash
 git push origin branch-1
 ```
+
+![Screenshot 2024-06-20 214315](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/e989eb40-dc03-4847-9ed9-fdb90fc54ea8)
+![Screenshot 2024-06-20 214315](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/d3f5147d-22b1-4088-8254-97be6ffcf2af)
+![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/a9d708ab-2f9b-4335-bb1c-d5399d082c10)
+![Screenshot 2024-06-20 214349](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/6ed80e64-d127-4446-a773-de04acfbe5cc)
+![Screenshot 2024-06-20 214416](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/10c17bb4-8e18-48ee-a315-a38671a49ce4)
+![Screenshot 2024-06-20 214416](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/1f250b73-fc56-41f5-b381-3bca0876f8ad)
+![Screenshot 2024-06-20 214437](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/ed6c3c74-4dfa-4281-b44c-f92ebbf6da75)
+![Screenshot 2024-06-20 214437](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/cf298366-8981-45ce-b03a-ea31c447502c)
+![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/e0e00823-12d3-4296-972b-efbebbef7088)
+![Screenshot 2024-06-20 214457](https://github.com/praneeth-balamurugan/git-practise/assets/142014147/92edaa54-ed85-4982-b54d-c730a71c199f)
+x
 
 ### 5. Creating Another Branch and Adding Another File
 Create and switch to a new branch `branch-2`:
