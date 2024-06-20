@@ -1,4 +1,5 @@
-##Git Practise
+# Git Practise
+ 
 ## Introduction
 This guide will walk you through the basic Git operations, including creating a repository, initializing it, pushing code, creating branches, and merging branches back into the main branch.
 
